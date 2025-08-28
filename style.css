@@ -1,0 +1,159 @@
+html {
+  scroll-behavior: smooth;
+}
+nav {
+  background-color:rgb(201, 63, 63);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+nav .logo {
+  display: flex;
+  align-items: center;
+}
+nav .logo img {
+  width: 100px;
+  margin-right: 10px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: large;
+}
+nav ul li a:hover {
+  color: #ffd700;
+}
+.logo h1{
+  color: white;
+  font-size: 25px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 700px;
+  background-color: rgb(201, 63, 63);
+}
+.head-text {
+  padding-left: 75px;
+  font-size: large;
+  padding-top: 30px;
+  color: white;
+  line-height: 1.5;
+}
+.head-image{
+  padding: 20px;
+}
+button{
+  border-radius: 50px;
+  background-color: orange;
+}
+i{
+  color: #ffd700;
+}
+
+.about{
+  display: flex;
+  justify-content: space-evenly;
+  text-align: justify;
+  padding: 50px;
+  gap: 150px;
+  background-color: rgb(248, 252, 255);
+}
+.about-image{
+   padding-left: 25px;
+}
+.about-text h1{
+  text-align: center;
+}
+.about-text p{
+      font-size: large;
+      text-align: justify;
+      font-weight: 700px;
+      line-height: 1.9;
+      padding-top: 10px;
+}
+
+
+.menu{
+  background-color: rgb(204, 78, 78);
+  padding-top: 30px;
+  color: white;
+}
+.menu h1{
+  text-align: center;
+}
+.menu-image{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 40px;
+  padding: 70px;
+}
+.pic img {
+  padding-left: 150px;
+}
+.pic h2,p{
+  text-align: center;
+  font-size: 17px;
+}
+.g-text{
+  text-align: center;
+  padding-right:150px ;
+}
+.Gallery{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  justify-content: space-evenly;
+  gap: 40px;
+  padding: 70px;
+}
+.gallery{
+  background-color: rgb(253, 254, 255);
+  padding-left: 150px;
+}
+footer{
+  text-align: center;
+  color: white;
+  background-color: rgb(204, 78, 78);
+}
+footer h1{
+  font-size: 30px;
+  margin: auto;
+  padding-top: 30px;
+  font-weight: bolder;
+}
+.f1{
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  padding-left: 450px;
+  padding-top:30px;
+  font-size: 25px;
+}
+.f2{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding-left: 30px;
+    padding-top: 30px;
+    font-size: 25px;
+}
+.f3 p{
+  font-size: 20px;
+  text-align: center;
+  padding-left: 70px;
+  padding-top: 10px;
+  padding-bottom: 30px;
+}
+.f2 a i{
+  color: white;
+}
+
+
